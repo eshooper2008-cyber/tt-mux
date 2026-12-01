@@ -65,7 +65,7 @@ flowchart LR
 Synthesised to basic logic gates, the mux becomes 6 AND gates, 3 OR gates and 2 inverters. Each data input is ANDed with one half of the select code, and the OR gates combine the results:
 
 <p align="center">
-  <img src="docs/images/mux_gates.svg" width="700" alt="Gate-level schematic of the 4:1 mux: inverters on the two select bits, AND gates gating each input, and OR gates combining them into the output">
+  <img src="docs/images/mux_gates.png" width="700" alt="Gate-level schematic of the 4:1 mux: inverters on the two select bits, AND gates gating each input, and OR gates combining them into the output">
 </p>
 
 On the real chip, the synthesis tool does even better. The SkyWater 130 nm standard-cell library already contains a dedicated 4-input mux cell, so the whole design maps to **a single `sky130_fd_sc_hd__mux4_2` cell**.
